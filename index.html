@@ -97,7 +97,7 @@
       id: 'nx', name: 'NX Port Studio', x: 80, y: 12, color: ['#1e3a8a', '#0ea5e9'],
       title: 'NX Port Studio', type: 'macOS · Python · C · Swift/Xcode · Open source',
       intro: 'Un espacio de trabajo para macOS que convierte tus propios archivos de juegos de Nintendo Switch en apps nativas de Apple: eliges el juego, preparas recursos y generas una app para Mac o un port para iPhone/iPad firmado con Xcode.',
-      hero: [{ src: 'images/nx/studio-new-port.jpg', caption: 'Nuevo port: eliges entradas y plataforma Apple', wide: true }],
+      hero: [{ src: 'images/nx/studio-library.jpg', caption: 'Biblioteca: mis ports instalados, mi cuenta de Nextendo y el estado online de cada juego', wide: true }],
       quote: 'Probé una carrera completa de Mario Kart 8 Deluxe entre un port nativo en Mac y mi Switch físico por LAN.',
       repo: 'NX-Port-Studio',
       sections: [
@@ -107,10 +107,21 @@
           'Importación de firmware propio (Miis, fuentes, certificados) con validación de versión.',
           'Controles nativos: Joy-Con, mandos de Xbox, movimiento y vibración.',
           'Juego online, LAN y local inalámbrico (puente LDN) desde el menú del juego.',
+          'Lanzador tipo consola: Biblioteca con amigos, fotos de perfil de Nextendo y control con mando.',
+          'Avisos de amigos de Nextendo dentro de los juegos, en Mac y iPhone.',
           'Transferencia de partidas guardadas JKSV en ZIP entre Studio, Mac e iPhone.',
         ], images: [
-          { src: 'images/nx/studio-firmware.jpg', caption: 'Biblioteca de recursos de sistema versionados' },
-          { src: 'images/nx/studio-local-play.jpg', caption: 'Descubrimiento local de salas' },
+          { src: 'images/nx/studio-new-port.jpg', caption: 'Nuevo port: eliges los archivos del juego y la plataforma Apple' },
+          { src: 'images/nx/studio-nextendo.jpg', caption: 'Catálogo firmado de servicios de Nextendo' },
+        ] },
+        { heading: 'Online con Nextendo', list: [
+          'Mario Kart 8 Deluxe 4.0.1 (Mac): una carrera completa en línea mundial.',
+          'Super Smash Bros. Ultimate 13.0.5 (Mac): una ronda contra un jugador remoto.',
+          'Splatoon 3 12.0.0 (Mac): un turno completo de Salmon Run con otros jugadores.',
+          'Animal Crossing: New Horizons 3.0.3 (Mac y iPhone): visitas entre islas con código Dodo.',
+          'Super Mario Bros. Wonder 1.2.1 (Mac): entré a la sala de un amigo por internet y empezamos un nivel juntos.',
+          'Splatoon 2 5.5.2 (Mac): llegué al lobby y a la cola de Territorial.',
+          'La Biblioteca de Studio muestra qué juegos acepta Nextendo, y cada compilación prepara su servicio online sin configurar nada.',
         ] },
         { heading: 'Bajo el capó', text: [
           'Construido sobre el motor nxnative, ejecuta código ARM64 reescrito en Apple silicon. Extendí el transporte de sockets, un backend TLS de Apple con verificación de certificados, un puente LDN propio y el mapeo de controles para Mac.',
