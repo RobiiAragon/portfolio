@@ -110,6 +110,8 @@ window.I18N_EN = {
  "Ubicación": "Location",
  "Escríbeme": "Write to me",
  "Experiencia": "Experience",
+ "· Prácticas · dic 2026 – actualidad": "· Internship · Dec 2026 – present",
+ "Experiencias XR (VR/AR/MR) en Unity con el Meta XR SDK.": "XR (VR/AR/MR) experiences in Unity with the Meta XR SDK.",
  "· Freelance SaaS · jun – sep 2026": "· Freelance SaaS · Jun – Sep 2026",
  "MVP full-stack con IA generativa para vacantes y evaluación de candidatos.": "Full-stack MVP with generative AI for job openings and candidate evaluation.",
  "· Prácticas · ago – dic 2025": "· Internship · Aug – Dec 2025",
